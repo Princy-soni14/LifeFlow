@@ -1,0 +1,221 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:orientation="vertical"
+    android:background="@color/light_red">
+
+    <!-- TOP BAR -->
+    <include android:id="@+id/topbar" layout="@layout/layout_admin_top_bar"/>
+
+    <!-- SCROLLABLE CONTENT -->
+    <ScrollView
+        android:layout_width="match_parent"
+        android:layout_height="0dp"
+        android:layout_weight="1"
+        android:fillViewport="true">
+
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="vertical"
+            android:padding="16dp">
+
+            <TextView
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="System Oversight"
+                android:textSize="28sp"
+                android:textStyle="bold"
+                android:textColor="#000000"/>
+
+            <TextView
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="Intelligence-led resource optimization"
+                android:textColor="@color/text_gray"
+                android:layout_marginBottom="20dp"/>
+
+            <!-- STAT CARDS ROW -->
+            <LinearLayout
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:orientation="horizontal"
+                android:layout_marginBottom="24dp">
+
+                <com.google.android.material.card.MaterialCardView
+                    android:layout_width="0dp"
+                    android:layout_height="wrap_content"
+                    android:layout_weight="1"
+                    android:layout_margin="4dp"
+                    app:cardCornerRadius="12dp"
+                    app:cardElevation="4dp">
+                    <LinearLayout android:padding="12dp" android:orientation="vertical"
+                        android:layout_width="match_parent" android:layout_height="wrap_content">
+                        <TextView android:layout_width="wrap_content" android:layout_height="wrap_content"
+                            android:text="VERIFIED" android:background="@color/status_green"
+                            android:textSize="10sp" android:padding="2dp"/>
+                        <TextView
+                            android:id="@+id/tvMemberCount"
+                            android:layout_width="wrap_content" android:layout_height="wrap_content"
+                            android:text="10" android:textSize="20sp" android:textStyle="bold"
+                            android:layout_marginTop="10dp"/>
+                        <TextView android:layout_width="wrap_content" android:layout_height="wrap_content"
+                            android:text="GLOBAL MEMBERS" android:textSize="8sp"
+                            android:textColor="@color/text_gray"/>
+                    </LinearLayout>
+                </com.google.android.material.card.MaterialCardView>
+
+                <com.google.android.material.card.MaterialCardView
+                    android:layout_width="0dp"
+                    android:layout_height="wrap_content"
+                    android:layout_weight="1"
+                    android:layout_margin="4dp"
+                    app:cardCornerRadius="12dp"
+                    app:cardElevation="4dp">
+                    <LinearLayout android:padding="12dp" android:orientation="vertical"
+                        android:layout_width="match_parent" android:layout_height="wrap_content">
+                        <TextView android:layout_width="wrap_content" android:layout_height="wrap_content"
+                            android:text="INVENTORY" android:background="@color/status_red_light"
+                            android:textSize="10sp" android:padding="2dp"/>
+                        <TextView
+                            android:id="@+id/tvInventoryCount"
+                            android:layout_width="wrap_content" android:layout_height="wrap_content"
+                            android:text="55" android:textSize="20sp" android:textStyle="bold"
+                            android:layout_marginTop="10dp"/>
+                        <TextView android:layout_width="wrap_content" android:layout_height="wrap_content"
+                            android:text="TOTAL GRID UNITS" android:textSize="8sp"
+                            android:textColor="@color/text_gray"/>
+                    </LinearLayout>
+                </com.google.android.material.card.MaterialCardView>
+
+                <com.google.android.material.card.MaterialCardView
+                    android:layout_width="0dp"
+                    android:layout_height="wrap_content"
+                    android:layout_weight="1"
+                    android:layout_margin="4dp"
+                    app:cardCornerRadius="12dp"
+                    app:cardElevation="4dp">
+                    <LinearLayout android:padding="12dp" android:orientation="vertical"
+                        android:layout_width="match_parent" android:layout_height="wrap_content">
+                        <TextView android:layout_width="wrap_content" android:layout_height="wrap_content"
+                            android:text="NODES" android:background="#E0E0E0"
+                            android:textSize="10sp" android:padding="2dp"/>
+                        <TextView
+                            android:id="@+id/tvNodeCount"
+                            android:layout_width="wrap_content" android:layout_height="wrap_content"
+                            android:text="3" android:textSize="20sp" android:textStyle="bold"
+                            android:layout_marginTop="10dp"/>
+                        <TextView android:layout_width="wrap_content" android:layout_height="wrap_content"
+                            android:text="ACTIVE HUB NODES" android:textSize="8sp"
+                            android:textColor="@color/text_gray"/>
+                    </LinearLayout>
+                </com.google.android.material.card.MaterialCardView>
+
+            </LinearLayout>
+
+            <!-- STRATEGIC MATRIX LABEL -->
+            <TextView
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="STRATEGIC MATRIX"
+                android:textStyle="bold"
+                android:textSize="12sp"
+                android:layout_marginBottom="12dp"/>
+
+            <!-- CRITICAL CARD -->
+            <com.google.android.material.card.MaterialCardView
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginBottom="12dp"
+                app:cardCornerRadius="12dp"
+                app:cardBackgroundColor="#FFF8F8">
+                <LinearLayout android:padding="16dp" android:orientation="vertical"
+                    android:layout_width="match_parent" android:layout_height="wrap_content">
+                    <TextView android:layout_width="match_parent" android:layout_height="wrap_content"
+                        android:text="CRITICAL" android:gravity="end"
+                        android:textColor="@color/lifeflow_red" android:textStyle="bold" android:textSize="10sp"/>
+                    <TextView android:layout_width="wrap_content" android:layout_height="wrap_content"
+                        android:text="SUPPLY DEFICIT"
+                        android:textColor="@color/lifeflow_red" android:textStyle="bold"/>
+                    <TextView android:layout_width="wrap_content" android:layout_height="wrap_content"
+                        android:text="Alert: Low stock for types: A+, A-, B+..."
+                        android:textSize="11sp" android:layout_marginTop="4dp"/>
+                    <com.google.android.material.button.MaterialButton
+                        android:id="@+id/btnInitiateDrive"
+                        android:layout_width="match_parent"
+                        android:layout_height="wrap_content"
+                        android:text="INITIATE DRIVE ↗"
+                        android:textAllCaps="false"
+                        app:backgroundTint="@color/lifeflow_red"
+                        android:layout_marginTop="12dp"/>
+                </LinearLayout>
+            </com.google.android.material.card.MaterialCardView>
+
+            <!-- ACTION CARD -->
+            <com.google.android.material.card.MaterialCardView
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginBottom="12dp"
+                app:cardCornerRadius="12dp"
+                app:cardBackgroundColor="#FFFFF0">
+                <LinearLayout android:padding="16dp" android:orientation="vertical"
+                    android:layout_width="match_parent" android:layout_height="wrap_content">
+                    <TextView android:layout_width="match_parent" android:layout_height="wrap_content"
+                        android:text="ACTION" android:gravity="end"
+                        android:textColor="@color/warning_orange" android:textStyle="bold" android:textSize="10sp"/>
+                    <TextView android:layout_width="wrap_content" android:layout_height="wrap_content"
+                        android:text="PENDING TRANSFERS"
+                        android:textColor="@color/warning_orange" android:textStyle="bold"/>
+                    <TextView android:layout_width="wrap_content" android:layout_height="wrap_content"
+                        android:text="2 movements awaiting authorization."
+                        android:textSize="11sp" android:layout_marginTop="4dp"/>
+                    <com.google.android.material.button.MaterialButton
+                        android:id="@+id/btnReviewPipeline"
+                        android:layout_width="match_parent"
+                        android:layout_height="wrap_content"
+                        android:text="REVIEW PIPELINE ↗"
+                        android:textAllCaps="false"
+                        app:backgroundTint="@color/warning_orange"
+                        android:layout_marginTop="12dp"/>
+                </LinearLayout>
+            </com.google.android.material.card.MaterialCardView>
+
+            <!-- PRIORITY CARD -->
+            <com.google.android.material.card.MaterialCardView
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginBottom="12dp"
+                app:cardCornerRadius="12dp"
+                app:cardBackgroundColor="#F3E5F5">
+                <LinearLayout android:padding="16dp" android:orientation="vertical"
+                    android:layout_width="match_parent" android:layout_height="wrap_content">
+                    <TextView android:layout_width="match_parent" android:layout_height="wrap_content"
+                        android:text="PRIORITY" android:gravity="end"
+                        android:textColor="#7B1FA2" android:textStyle="bold" android:textSize="10sp"/>
+                    <TextView android:layout_width="wrap_content" android:layout_height="wrap_content"
+                        android:text="PATIENT DEMAND"
+                        android:textColor="#7B1FA2" android:textStyle="bold"/>
+                    <TextView android:layout_width="wrap_content" android:layout_height="wrap_content"
+                        android:text="6 active critical requests. System allocation pending."
+                        android:textSize="11sp" android:layout_marginTop="4dp"/>
+                    <com.google.android.material.button.MaterialButton
+                        android:id="@+id/btnViewQueues"
+                        android:layout_width="match_parent"
+                        android:layout_height="wrap_content"
+                        android:text="VIEW QUEUES ↗"
+                        android:textAllCaps="false"
+                        app:backgroundTint="#7B1FA2"
+                        android:layout_marginTop="12dp"/>
+                </LinearLayout>
+            </com.google.android.material.card.MaterialCardView>
+
+        </LinearLayout>
+    </ScrollView>
+
+    <!-- BOTTOM BAR — outside ScrollView, always visible at bottom -->
+    <include layout="@layout/layout_bottombar"/>
+
+</LinearLayout>

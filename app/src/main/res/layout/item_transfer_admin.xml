@@ -1,0 +1,111 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    android:orientation="horizontal"
+    android:paddingStart="12dp"
+    android:paddingEnd="12dp"
+    android:paddingTop="10dp"
+    android:paddingBottom="10dp"
+    android:gravity="center_vertical"
+    android:background="@android:color/white">
+
+    <!-- ROUTE col (weight 3) -->
+    <LinearLayout
+        android:layout_width="0dp"
+        android:layout_height="wrap_content"
+        android:layout_weight="3"
+        android:orientation="vertical">
+
+        <TextView
+            android:id="@+id/tvRoute"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="LifeSaver NJ → Red Cross NY"
+            android:textSize="11sp"
+            android:textStyle="bold"
+            android:textColor="#111111"/>
+
+        <TextView
+            android:id="@+id/tvInitiator"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="ADMIN INITIATED"
+            android:textSize="9sp"
+            android:textColor="#AAAAAA"
+            android:layout_marginTop="2dp"/>
+    </LinearLayout>
+
+    <!-- PAYLOAD col (weight 2) -->
+    <TextView
+        android:id="@+id/tvPayload"
+        android:layout_width="0dp"
+        android:layout_height="wrap_content"
+        android:layout_weight="2"
+        android:text="4u B- PLATELET"
+        android:textSize="11sp"
+        android:textStyle="bold"
+        android:textColor="#111111"/>
+
+    <!-- STATUS col (weight 2) -->
+    <TextView
+        android:id="@+id/tvStatus"
+        android:layout_width="0dp"
+        android:layout_height="wrap_content"
+        android:layout_weight="2"
+        android:text="APPROVED"
+        android:textSize="9sp"
+        android:textStyle="bold"
+        android:textColor="#2E8B57"
+        android:paddingStart="5dp"
+        android:paddingEnd="5dp"
+        android:paddingTop="3dp"
+        android:paddingBottom="3dp"
+        android:background="#E8F5E9"/>
+
+    <!-- ACTIONS col (weight 2) — visible only for PENDING -->
+    <LinearLayout
+        android:id="@+id/layoutActions"
+        android:layout_width="0dp"
+        android:layout_height="wrap_content"
+        android:layout_weight="2"
+        android:orientation="horizontal"
+        android:gravity="end"
+        android:visibility="gone">
+
+        <com.google.android.material.button.MaterialButton
+            android:id="@+id/btnApprove"
+            android:layout_width="wrap_content"
+            android:layout_height="28dp"
+            android:text="✓"
+            android:textSize="10sp"
+            android:textAllCaps="false"
+            android:textColor="#FFFFFF"
+            app:backgroundTint="#2E8B57"
+            app:cornerRadius="6dp"
+            android:layout_marginEnd="3dp"
+            android:minWidth="0dp"
+            android:paddingStart="8dp"
+            android:paddingEnd="8dp"/>
+
+        <com.google.android.material.button.MaterialButton
+            android:id="@+id/btnReject"
+            android:layout_width="wrap_content"
+            android:layout_height="28dp"
+            android:text="✕"
+            android:textSize="10sp"
+            android:textAllCaps="false"
+            android:textColor="#E53935"
+            app:backgroundTint="#FFFFFF"
+            app:strokeColor="#E53935"
+            app:strokeWidth="1dp"
+            app:cornerRadius="6dp"
+            android:minWidth="0dp"
+            android:paddingStart="8dp"
+            android:paddingEnd="8dp"/>
+
+    </LinearLayout>
+
+</LinearLayout>

@@ -1,0 +1,34 @@
+<?xml version="1.0" encoding="utf-8"?>
+<menu xmlns:android="http://schemas.android.com/apk/res/android">
+
+    <item
+        android:id="@+id/nav_analytics"
+        android:icon="@drawable/ic_analytics"
+        android:title="Analytics"/>
+
+    <item
+        android:id="@+id/nav_users"
+        android:icon="@drawable/ic_user"
+        android:title="Users"/>
+
+    <item
+        android:id="@+id/nav_admin_inventory"
+        android:icon="@drawable/ic_inventory_admin"
+        android:title="Inventory"/>
+
+    <item
+        android:id="@+id/nav_admin_transfers"
+        android:icon="@drawable/ic_transfer_admin"
+        android:title="Transfers"/>
+
+    <item
+        android:id="@+id/nav_requests"
+        android:icon="@drawable/ic_request"
+        android:title="Requests"/>
+
+<!--    <item-->
+<!--        android:id="@+id/nav_admin_history"-->
+<!--        android:icon="@drawable/ic_history_admin"-->
+<!--        android:title="History"/>-->
+
+</menu>

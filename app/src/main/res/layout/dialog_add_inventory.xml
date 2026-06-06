@@ -1,0 +1,28 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:orientation="vertical"
+    android:padding="16dp"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content">
+
+    <EditText
+        android:id="@+id/etBlood"
+        android:hint="Blood Type (A+, O-, etc.)"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"/>
+
+    <AutoCompleteTextView
+        android:id="@+id/etComponent"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:hint="Select Component"
+        android:inputType="none"/>
+
+    <EditText
+        android:id="@+id/etUnits"
+        android:hint="Units"
+        android:inputType="number"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"/>
+
+</LinearLayout>

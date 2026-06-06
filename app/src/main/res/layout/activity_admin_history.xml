@@ -1,0 +1,161 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:orientation="vertical"
+    android:background="@color/light_red">
+
+    <!-- TOP BAR — untouched -->
+    <include android:id="@+id/topbar" layout="@layout/layout_admin_top_bar"/>
+
+    <!-- HEADER -->
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="vertical"
+        android:paddingStart="16dp"
+        android:paddingEnd="16dp"
+        android:paddingTop="16dp"
+        android:paddingBottom="8dp">
+
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="System Oversight"
+            android:textSize="26sp"
+            android:textStyle="bold"
+            android:textColor="#111111"/>
+
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="Intelligence-led resource optimization"
+            android:textSize="13sp"
+            android:textColor="#666666"
+            android:layout_marginBottom="12dp"/>
+    </LinearLayout>
+
+    <!-- AUDIT JOURNAL CARD -->
+    <com.google.android.material.card.MaterialCardView
+        android:layout_width="match_parent"
+        android:layout_height="0dp"
+        android:layout_weight="1"
+        android:layout_marginStart="12dp"
+        android:layout_marginEnd="12dp"
+        android:layout_marginBottom="4dp"
+        app:cardCornerRadius="16dp"
+        app:cardElevation="2dp"
+        app:cardBackgroundColor="#FFFFFF">
+
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="match_parent"
+            android:orientation="vertical">
+
+            <!-- AUDIT JOURNAL TOP BAR -->
+            <LinearLayout
+                android:layout_width="match_parent"
+                android:layout_height="48dp"
+                android:gravity="center_vertical"
+                android:paddingStart="14dp"
+                android:paddingEnd="14dp">
+
+                <ImageView
+                    android:layout_width="16dp"
+                    android:layout_height="16dp"
+                    android:src="@drawable/ic_history_admin"
+                    android:alpha="0.5"
+                    android:layout_marginEnd="6dp"
+                    android:contentDescription="history"/>
+
+                <TextView
+                    android:layout_width="0dp"
+                    android:layout_height="wrap_content"
+                    android:layout_weight="1"
+                    android:text="AUDIT JOURNAL"
+                    android:textStyle="bold"
+                    android:textSize="12sp"
+                    android:textColor="#111111"/>
+
+                <!-- Pipeline dropdown -->
+                <LinearLayout
+                    android:id="@+id/btnPipelineDropdown"
+                    android:layout_width="wrap_content"
+                    android:layout_height="32dp"
+                    android:orientation="horizontal"
+                    android:gravity="center_vertical"
+                    android:paddingStart="10dp"
+                    android:paddingEnd="10dp"
+                    android:background="@drawable/dropdown_border_bg">
+
+                    <TextView
+                        android:id="@+id/tvPipelineFilter"
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"
+                        android:text="Entire Event Pipeline"
+                        android:textSize="11sp"
+                        android:textColor="#333333"/>
+
+                    <ImageView
+                        android:layout_width="14dp"
+                        android:layout_height="14dp"
+                        android:src="@drawable/ic_dropdown"
+                        android:layout_marginStart="4dp"
+                        android:contentDescription="dropdown"/>
+                </LinearLayout>
+            </LinearLayout>
+
+            <!-- TABLE HEADER -->
+            <LinearLayout
+                android:layout_width="match_parent"
+                android:layout_height="36dp"
+                android:background="#F5F5F5"
+                android:gravity="center_vertical"
+                android:paddingStart="14dp"
+                android:paddingEnd="14dp">
+
+                <TextView
+                    android:layout_width="60dp"
+                    android:layout_height="wrap_content"
+                    android:text="CLASS"
+                    android:textSize="9sp"
+                    android:textStyle="bold"
+                    android:textColor="#555555"/>
+
+                <TextView
+                    android:layout_width="0dp"
+                    android:layout_height="wrap_content"
+                    android:layout_weight="1"
+                    android:text="OPERATION"
+                    android:textSize="9sp"
+                    android:textStyle="bold"
+                    android:textColor="#555555"/>
+
+                <TextView
+                    android:layout_width="90dp"
+                    android:layout_height="wrap_content"
+                    android:text="TIME"
+                    android:textSize="9sp"
+                    android:textStyle="bold"
+                    android:textColor="#555555"
+                    android:gravity="end"/>
+            </LinearLayout>
+
+            <!-- HISTORY ROWS RECYCLER -->
+            <androidx.recyclerview.widget.RecyclerView
+                android:id="@+id/recyclerAdminHistory"
+                android:layout_width="match_parent"
+                android:layout_height="0dp"
+                android:layout_weight="1"
+                android:clipToPadding="false"
+                android:paddingBottom="12dp"/>
+
+        </LinearLayout>
+    </com.google.android.material.card.MaterialCardView>
+
+    <!-- BOTTOM BAR — untouched -->
+    <include layout="@layout/layout_bottombar"/>
+
+</LinearLayout>

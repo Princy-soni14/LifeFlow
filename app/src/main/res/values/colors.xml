@@ -1,0 +1,30 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+
+    <!-- Main Theme Colors -->
+    <color name="red">#E53935</color>
+    <color name="light_red">#FDECEC</color>
+    <color name="white">#FFFFFF</color>
+    <color name="black">#000000</color>
+    <color name="gray">#777777</color>
+    <color name="green">#2E7D32</color>
+    <color name="orange">#EF6C00</color>
+    <color name="bg_pink">#FDF2F2</color>
+    <color name="lifeflow_red">#E54335</color>
+    <color name="card_white">#FFFFFF</color>
+    <color name="text_gray">#757575</color>
+    <color name="status_green">#E1F5E9</color>
+    <color name="status_red_light">#FFEBEE</color>
+    <color name="warning_orange">#D98E04</color>
+    <color name="role_admin_bg">#F3E5F5</color>
+    <color name="role_admin_text">#9C27B0</color>
+    <color name="role_bank_bg">#E3F2FD</color>
+    <color name="role_bank_text">#1E88E5</color>
+    <color name="role_donor_bg">#E8F5E9</color>
+    <color name="role_donor_text">#43A047</color>
+    <color name="search_bar_white">#FFFFFF</color>
+    <color name="btn_dark">#1A1C1E</color>
+    <color name="priority_orange">#E65100</color>
+
+
+</resources>

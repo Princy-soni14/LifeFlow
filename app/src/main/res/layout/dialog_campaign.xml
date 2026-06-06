@@ -1,0 +1,54 @@
+<LinearLayout
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    android:padding="16dp"
+    android:orientation="vertical"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content">
+
+    <EditText
+        android:id="@+id/etTitle"
+        android:layout_width="match_parent"
+        android:layout_height="48dp"
+        android:hint="Camp Title"
+        android:inputType="text"
+        android:padding="12dp"/>
+
+    <EditText
+        android:id="@+id/etLocation"
+        android:layout_width="match_parent"
+        android:layout_height="48dp"
+        android:hint="Location"
+        android:inputType="text"
+        android:layout_marginTop="8dp"
+        android:padding="12dp"/>
+
+    <EditText
+        android:id="@+id/etDate"
+        android:layout_width="match_parent"
+        android:layout_height="48dp"
+        android:hint="Select Date"
+        android:focusable="false"
+        android:clickable="true"
+        android:inputType="none"
+        android:layout_marginTop="8dp"
+        android:padding="12dp"/>
+
+    <EditText
+        android:id="@+id/etBlood"
+        android:layout_width="match_parent"
+        android:layout_height="48dp"
+        android:hint="Blood Type"
+        android:inputType="text"
+        android:layout_marginTop="8dp"
+        android:padding="12dp"/>
+
+    <EditText
+        android:id="@+id/etUnits"
+        android:layout_width="match_parent"
+        android:layout_height="48dp"
+        android:hint="Units Required"
+        android:inputType="number"
+        android:layout_marginTop="8dp"
+        android:padding="12dp"/>
+
+</LinearLayout>

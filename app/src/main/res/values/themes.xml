@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+
+    <style name="Theme.LifeFlow" parent="Theme.MaterialComponents.Light.NoActionBar">
+        <!-- Primary brand color -->
+        <item name="colorPrimary">#E31C1C</item>
+        <item name="colorOnPrimary">#FFFFFF</item>
+
+        <!-- Background -->
+        <item name="android:windowBackground">#F6F2F1</item>
+
+        <!-- Status bar -->
+        <item name="android:statusBarColor">#FFFFFF</item>
+
+
+    </style>
+
+    <style name="UnderlineShape">
+        <item name="cornerFamily">rounded</item>
+        <item name="cornerSize">2dp</item>
+    </style>
+
+</resources>

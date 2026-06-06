@@ -1,0 +1,41 @@
+<resources>
+    <string name="app_name">LifeFlow</string>
+    <string name="app_logo">App Logo</string>
+    <string name="admin">Admin | ⎋</string>
+    <string name="system_oversight">System Oversight</string>
+    <string name="optimization">Intelligence-led resource optimization</string>
+    <string name="transfer_authorization">Transfer Authorization</string>
+    <string name="transfer_desc">Manage hub-to-hub movement requests.</string>
+    <string name="direct_transfer">DIRECT TRANSFER</string>
+    <string name="route">ROUTE</string>
+    <string name="payload">PAYLOAD</string>
+    <string name="status">STATUS</string>
+    <string name="actions">ACTIONS</string>
+    <string name="approved">APPROVED</string>
+    <string name="approve">APPROVE</string>
+    <string name="reject">REJECT</string>
+    <string name="analytics">Analytics</string>
+    <string name="users">Users</string>
+    <string name="inventory">Inventory</string>
+    <string name="transfers">Transfers</string>
+    <string name="requests">Requests</string>
+    <string name="history">History</string>
+    <string name="active_camps_nearby">ACTIVE CAMPS NEARBY</string>
+    <string name="your_journal">YOUR JOURNAL</string>
+    <string name="lifeflow">LifeFlow</string>
+    <string name="name">Name</string>
+    <string name="welcome_back">WELCOME BACK</string>
+    <string name="address">Address</string>
+    <string name="_5">5</string>
+    <string name="donations">DONATIONS</string>
+    <string name="_2">2</string>
+    <string name="credits">CREDITS</string>
+    <string name="_12_01_2025_donation_red_cross_o_n12_02_2025_redemption_red_cross_o">12/01/2025 - Donation - Red Cross - O+\n12/02/2025 - Redemption - Red Cross - O+</string>
+    <string name="urgent">URGENT</string>
+    <string name="bank_name">BANK NAME</string>
+    <string name="dd_mm_yyyy">DD-MM-YYYY</string>
+    <string name="donate">DONATE</string>
+    <string name="navigate">NAVIGATE</string>
+    <string name="todo">TODO</string>
+
+</resources>

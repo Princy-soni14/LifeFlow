@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="utf-8"?>
+<com.google.android.material.bottomnavigation.BottomNavigationView
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:id="@+id/bottomNavigation"
+    android:layout_width="match_parent"
+    android:layout_height="65dp"
+    android:background="@color/white"
+
+    app:menu="@menu/bottom_nav_menu"
+    app:labelVisibilityMode="unlabeled"
+    app:itemIconSize="24dp"
+    app:itemRippleColor="@android:color/transparent"
+
+    app:itemIconTint="@color/nav_icon_selector"
+
+    app:itemBackground="@drawable/bg_nav_underline"/>

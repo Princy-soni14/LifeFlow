@@ -1,0 +1,110 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    android:orientation="horizontal"
+    android:paddingStart="16dp"
+    android:paddingEnd="16dp"
+    android:paddingTop="12dp"
+    android:paddingBottom="12dp"
+    android:gravity="center_vertical"
+    android:background="@android:color/white">
+
+    <!-- ORIGIN (weight 2) — direct child, ID resolves fine -->
+    <TextView
+        android:id="@+id/tvOrigin"
+        android:layout_width="0dp"
+        android:layout_height="wrap_content"
+        android:layout_weight="2"
+        android:text="System Administrator"
+        android:textSize="11sp"
+        android:textStyle="bold"
+        android:textColor="#111111"/>
+
+    <!-- BLOOD BADGE — direct child -->
+    <TextView
+        android:id="@+id/tvBloodBadge"
+        android:layout_width="28dp"
+        android:layout_height="28dp"
+        android:gravity="center"
+        android:text="A-"
+        android:textColor="#FFFFFF"
+        android:textSize="9sp"
+        android:textStyle="bold"
+        android:background="@drawable/badge_red"/>
+
+    <!-- URGENCY — direct child -->
+    <TextView
+        android:id="@+id/tvUrgency"
+        android:layout_width="0dp"
+        android:layout_height="wrap_content"
+        android:layout_weight="1"
+        android:gravity="center_vertical"
+        android:text="URGENT"
+        android:textColor="#E53935"
+        android:textSize="8sp"
+        android:textStyle="bold"
+        android:paddingStart="6dp"/>
+
+    <!-- NOTIFY ALL wrapper — direct child -->
+    <LinearLayout
+        android:id="@+id/btnNotifyAll"
+        android:layout_width="wrap_content"
+        android:layout_height="26dp"
+        android:orientation="horizontal"
+        android:gravity="center_vertical"
+        android:paddingStart="6dp"
+        android:paddingEnd="6dp"
+        android:layout_marginEnd="4dp"
+        android:background="@drawable/btn_rounded_outline_blue">
+
+        <ImageView
+            android:layout_width="10dp"
+            android:layout_height="10dp"
+            android:src="@android:drawable/ic_dialog_email"
+            android:alpha="0.4"
+            android:layout_marginEnd="2dp"
+            android:contentDescription="notify"/>
+
+        <!-- tvNotifyCount is INSIDE btnNotifyAll LinearLayout — this is OK
+             because btnNotifyAll itself IS a direct child of root -->
+        <TextView
+            android:id="@+id/tvNotifyCount"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="NOTIFY ALL (0)"
+            android:textSize="7sp"
+            android:textColor="#777777"/>
+    </LinearLayout>
+
+    <!-- MATCH — direct child -->
+    <TextView
+        android:id="@+id/btnMatch"
+        android:layout_width="wrap_content"
+        android:layout_height="26dp"
+        android:gravity="center"
+        android:text="⊕ MATCH"
+        android:textColor="#FFFFFF"
+        android:textSize="7sp"
+        android:textStyle="bold"
+        android:paddingStart="7dp"
+        android:paddingEnd="7dp"
+        android:layout_marginEnd="3dp"
+        android:background="@drawable/pill_purple"/>
+
+    <!-- ABORT — direct child -->
+    <TextView
+        android:id="@+id/btnAbort"
+        android:layout_width="wrap_content"
+        android:layout_height="26dp"
+        android:gravity="center"
+        android:text="ABORT"
+        android:textColor="#FFFFFF"
+        android:textSize="7sp"
+        android:textStyle="bold"
+        android:paddingStart="7dp"
+        android:paddingEnd="7dp"
+        android:background="@drawable/pill_abort"/>
+
+</LinearLayout>
